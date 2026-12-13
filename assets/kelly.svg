@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#193f3b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+  <title>Kelly's little computer</title>
+  <path d="M15 51h34l5 6q1 3-3 3H12q-4 0-2-4z" fill="#a6c8ab"/>
+  <path d="M16 56h5m4 0h13m4 0h4" stroke-width="1.8"/>
+  <path d="M12 12h34q10 0 11 9l1 23q0 9-9 9H15q-9 0-9-8V20q0-8 6-8Z" fill="#8eb3a0"/>
+  <path d="M14 12h29q8 0 8 8v25q0 8-8 8H14q-8 0-8-8V20q0-8 8-8Z" fill="#ffedc2"/>
+  <path d="M12 24q0-6 6-6h21q6 0 6 6v11q0 6-6 6H18q-6 0-6-6Z" fill="#235751"/>
+  <path d="M20 26v4m17-4v4m-12 2q3 5 7 0" stroke="#fffbdf" stroke-width="3.3"/>
+  <path d="M16.5 33h2m20 0h2" stroke="#ffa18e" stroke-width="2.8"/>
+  <path d="M13 47h12" stroke-width="2.8"/>
+  <circle cx="42" cy="47" r="2.6" fill="#e87d45" stroke-width="1.4"/>
+  <g stroke="#895219" stroke-width="1.9">
+    <path d="M41 17q4-6 3-12 6-5 11-3l-1 5 4-3q5 4 4 9-8-2-18 6Z" fill="#f8bd43"/>
+    <path d="m43 17 7-10m-7 10 12-7" stroke-width="1.4"/>
+  </g>
+</svg>

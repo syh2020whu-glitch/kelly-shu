@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="120" height="32" viewBox="0 0 120 32">
+  <title>Indigo band with squared spirals and crossing threads</title>
+  <defs>
+    <g id="spiral" fill="none" stroke="#fff7dc" stroke-width="2.4" stroke-linecap="square">
+      <path d="M0 24H20V8H4V19H15V13H9V14"/>
+      <path d="M20 8H40V24H25V13H35V19H31V18"/>
+    </g>
+    <path id="cross" d="M-4 8V24M4 8V24M-8 12H8M-8 20H8" fill="none" stroke="#b5cde0" stroke-width="2.6"/>
+    <pattern id="thread" width="3" height="3" patternUnits="userSpaceOnUse">
+      <path d="M0 0H3V3" stroke="#14284c" stroke-opacity=".28" stroke-width=".7" fill="none"/>
+    </pattern>
+  </defs>
+  <rect width="120" height="32" fill="#203f68"/>
+  <path d="M0 2H120M0 30H120" stroke="#b1cce0" stroke-width="1.5"/>
+  <path d="M0 4.5H120M0 27.5H120" stroke="#fff7dc" stroke-dasharray="2 2"/>
+  <use xlink:href="#spiral" x="1"/>
+  <use xlink:href="#cross" x="51"/>
+  <use xlink:href="#spiral" x="61"/>
+  <use xlink:href="#cross" x="111"/>
+  <path d="M48 16l3-3 3 3-3 3Zm60 0 3-3 3 3-3 3Z" fill="#edba80"/>
+  <rect width="120" height="32" fill="url(#thread)"/>
+</svg>

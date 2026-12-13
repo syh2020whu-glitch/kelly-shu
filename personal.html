@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbfaf5">
+  <title>Personal · Yuhan (Kelly) Shu 舒裕涵</title>
+  <meta name="description" content="My hometown of Duyun, Guizhou, and places I have visited.">
+  <link rel="icon" type="image/svg+xml" href="assets/kelly.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+  <script defer src="travel.js"></script>
+</head>
+<body class="personal" id="top">
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="index.html#top"><img src="assets/kelly.svg" width="42" height="42" alt=""><span lang="en">Kelly</span></a>
+    <nav id="nav" aria-label="Main">
+      <a href="index.html#about" data-zh="关于我">About</a>
+      <a href="index.html#research" data-zh="研究">Research</a>
+      <a href="index.html#publications" data-zh="论文">Publications</a>
+      <a href="index.html#experience" data-zh="经历">Experience</a>
+      <a href="index.html#honors" data-zh="荣誉">Honors</a>
+      <a href="personal.html" aria-current="page" data-zh="生活">Personal</a>
+    </nav>
+    <button class="language" type="button"><svg aria-hidden="true" class="icon globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></svg><span data-zh="EN" lang="zh-Hans">中文</span></button>
+    <button class="hamburger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true" class="icon menu" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></svg><svg aria-hidden="true" class="icon close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hometown">
+    <div class="personal-title">
+      <div class="hello">
+        <strong lang="pcc">Mengz ndil!</strong>
+        <span data-zh="布依语里的「你好」">“Hello” in Bouyei</span>
+      </div>
+      <h1><span class="woven" data-zh="家乡">Home</span><span data-zh="与旅途"> &amp; Travels</span></h1>
+      <p data-zh="我的家乡是贵州都匀。想带你从螺丝壳的林间走到石板街，等天色暗下来，再一起去剑江边看百子桥亮灯。">I’m from Duyun, Guizhou. Let me take you from the woods of Luosike to the old stone streets of my hometown. At dusk, we’ll follow the Jianjiang River to watch the lights come on at Baizi Bridge.</p>
+    </div>
+    <div class="film portrait-film" id="duyun">
+      <div class="screen">
+        <video id="moon" playsinline preload="none" controls width="720" height="1280" poster="assets/duyun-moon.webp" aria-labelledby="moon-title" aria-describedby="moon-note" src="assets/duyun-moon.mp4"></video>
+        <button class="film-cover" type="button" aria-controls="moon" hidden>
+          <span class="play-symbol"><svg viewBox="0 0 24 24" width="29" height="29" aria-hidden="true"><path d="M7 4Q7 3 8 3.5L21 11.2Q22 12 21 12.8L8 20.5Q7 21 7 20Z" fill="currentColor"/></svg></span>
+          <span class="film-caption"><span class="film-title" id="moon-title" data-zh="月亮落在都匀">Moon over Duyun</span>
+          <span><span data-zh="播放短片">Play short film</span> &nbsp;·&nbsp; 0:25</span></span>
+        </button>
+      </div>
+      <div class="film-links">
+        <span id="moon-note" data-zh="动画短片 · 布依族民歌《好花红》">Animation · Bouyei folk song</span>
+        <a href="assets/duyun-moon.mp4" target="_blank" rel="noopener" data-zh="单独观看">Open film</a>
+      </div>
+    </div>
+    <div class="film landscape-film">
+      <div class="screen">
+        <video id="qiannan" playsinline preload="none" controls width="1280" height="720" poster="assets/qiannan-cover.webp" aria-labelledby="film-title" src="assets/qiannan.mp4"></video>
+        <button class="film-cover" type="button" aria-controls="qiannan" hidden>
+          <span class="play-symbol"><svg viewBox="0 0 24 24" width="29" height="29" aria-hidden="true"><path d="M7 4Q7 3 8 3.5L21 11.2Q22 12 21 12.8L8 20.5Q7 21 7 20Z" fill="currentColor"/></svg></span>
+          <span class="film-caption"><span id="film-title" class="film-title" data-zh="黔南来信">A Letter from Qiannan</span>
+          <span><span data-zh="播放水彩短片">Play film</span> &nbsp;·&nbsp; 1:36</span></span>
+        </button>
+      </div>
+      <div class="film-links">
+        <span data-zh="黔南十二县市 · 中英字幕">A tour of Qiannan · Chinese &amp; English</span>
+        <a href="assets/qiannan.mp4" download="A-Letter-from-Qiannan.mp4" data-zh="下载短片">Download film</a>
+      </div>
+    </div>
+    <div class="souvenirs">
+      <div class="deck">
+        <figure>
+          <button class="card-face" type="button" aria-haspopup="dialog" aria-controls="postcards" data-card="0">
+            <img src="assets/duyun.webp" width="1536" height="1024" alt="Xishan Bridge in Duyun, seen from above the gateway">
+          </button>
+          <figcaption hidden><span data-zh="西山大桥">Xishan Bridge</span></figcaption>
+        </figure>
+        <figure>
+          <button class="card-face" type="button" aria-haspopup="dialog" aria-controls="postcards" data-card="1">
+            <img src="assets/shiban.webp" width="1536" height="1024" alt="Wooden shopfronts on Shiban Street in Duyun">
+          </button>
+          <figcaption hidden><span data-zh="石板街">Shiban Street</span></figcaption>
+        </figure>
+      </div>
+      <button type="button" class="letter" aria-haspopup="dialog" aria-controls="postcards" data-card="0">
+        <span data-zh="翻看都匀明信片">Postcards from Duyun</span>
+        <img src="assets/xiaoji-letter.webp" width="350" height="394" alt="">
+      </button>
+    </div>
+    <details class="thread">
+      <summary>
+        <span class="wish" data-zh="愿你每走过一座桥，都有好风景相迎。">May a beautiful view greet you on the other side of every bridge.</span>
+        <span class="thread-label"><span data-zh="织纹里的祝福">A wish in the weave</span> <svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></svg></span>
+      </summary>
+      <div>
+        <p data-zh="页首的蓝色取自都匀的布依族蓝靛染织。顺着织带上方折回旋的线条看，能找到青铜器上常见的雷纹。在黔南荔波的一件布依族织锦上，绵延的雷纹寄托着吉利长久的心愿。上面这句寄语借了雷纹的寓意，也借了家乡的桥。">The blue border takes its color from Bouyei indigo weaving in Duyun. Trace the squared spirals and you’ll find a pattern familiar from ancient Chinese bronzes. On a Bouyei brocade from nearby Libo, the repeating motif carries a wish for lasting good fortune. That wish and the bridge back home inspired the line above.</p>
+        <p class="film-notes" data-zh="《月亮落在都匀》参考家乡实景，用动画把剑江上的灯影化成一只蜡染金蝶。配乐节选自龚琳娜演唱的布依族民歌《好花红》。">In <i>Moon over Duyun</i>, the lights on the Jianjiang River gather into a golden butterfly inspired by batik. The soundtrack features an excerpt from Gong Linna’s recording of the Bouyei folk song <i>Hao Hua Hong</i>.</p>
+        <p class="film-notes" data-zh="两部短片均使用了 AI 辅助创作的画面。《黔南来信》里，西山大桥和石板街的水彩画由照片转绘，惠水一段的无词对唱是合成配乐。">Both films use AI-assisted imagery. The watercolors of Xishan Bridge and Shiban Street in <i>A Letter from Qiannan</i> are based on photographs. The wordless duet in the Huishui scene is part of the synthesized score.</p>
+        <div class="sources">
+          <a href="https://www.gzstv.com/a/fa87aa3b9f07441da5ae77cb3f34ab0d" target="_blank" rel="noopener" data-zh="贵州音乐广播《好花红》">Hao Hua Hong on Guizhou Music Radio</a>
+          <a href="https://zhuanti.mct.gov.cn/xcss2024_xcygj/guizhou/detail_g7yU_1057/7524.html" target="_blank" rel="noopener" data-zh="黔南风味">Food in Qiannan</a>
+          <a href="https://www.ihchina.cn/project_details/12668/" target="_blank" rel="noopener" data-zh="惠水好花红调">Huishui folk music</a>
+          <a href="https://gjcr.moa.gov.cn/cty/202005/t20200519_6344476.htm" target="_blank" rel="noopener" data-zh="都匀茶山">Duyun tea gardens</a>
+          <a href="https://zhuanti.mct.gov.cn/xcss2024_nlhwzzxc/guizhou/detail/8184.html" target="_blank" rel="noopener" data-zh="罗甸大井村">Dajing Village</a>
+          <a href="https://lanmama.lib.hku.hk/items/show/30" target="_blank" rel="noopener" data-zh="看布依族织锦原件 ↗">See the Bouyei brocade ↗</a>
+          <a href="https://huacheng.gz-cmc.com/pages/2022/04/30/401f95ed9dc74fcb8fabfbef769f8c21.html" target="_blank" rel="noopener" data-zh="都匀蓝靛染织 ↗">Indigo weaving in Duyun ↗</a>
+          <a href="https://glottosphere.com/dictionary/pcc/mengz%20ndil" target="_blank" rel="noopener" data-zh="布依语问候 ↗">Bouyei greeting ↗</a>
+        </div>
+      </div>
+    </details>
+  </section>
+  <dialog id="postcards" aria-labelledby="card-heading">
+    <form method="dialog"><button aria-label="Close" autofocus><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></svg></button></form>
+    <div class="card-heading" aria-live="polite"><span></span><h2 id="card-heading"></h2>
+      <a class="ref" href="https://www.sohu.com/a/572265256_542552" target="_blank" rel="noopener" data-zh="转绘原图">Photo source</a>
+      <a class="ref" href="https://www.guizhoutravel.com/exploreDetail?id=2014178681654161409&amp;style=1&amp;type=3" target="_blank" rel="noopener" data-zh="转绘原图" hidden>Photo source</a>
+    </div>
+    <button class="turn" type="button" aria-labelledby="flip-label" aria-describedby="card-art">
+      <img id="card-art" width="1536" height="1024" alt="">
+      <span id="note" class="note" hidden>
+        <span class="mark" aria-hidden="true">都匀</span>
+        <span class="salute" lang="pcc">Mengz ndil!</span>
+        <span class="message"></span>
+        <span class="signature" data-zh="裕涵">Yuhan</span>
+      </span>
+    </button>
+    <div class="card-controls">
+      <button type="button" class="earlier"><span aria-hidden="true">←</span> <span data-zh="上一张">Previous</span></button>
+      <button type="button" id="flip-label"></button>
+      <button type="button" class="later"><span data-zh="下一张">Next</span> <span aria-hidden="true">→</span></button>
+    </div>
+  </dialog>
+  <section class="places" aria-labelledby="travel-heading">
+    <div class="map-heading">
+      <h2 id="travel-heading" data-zh="我喜欢旅行">I love to travel</h2>
+      <div class="regions" role="group" aria-labelledby="travel-heading">
+        <button data-region="world" aria-pressed="true" data-zh="全部">World</button>
+        <button data-region="asia" aria-pressed="false" data-zh="亚洲">Asia</button>
+        <button data-region="europe" aria-pressed="false" data-zh="欧洲">Europe</button>
+        <button data-region="america" aria-pressed="false" data-zh="北美洲">North America</button>
+      </div>
+    </div>
+    <div class="atlas">
+      <svg id="map" viewBox="0 0 1080 435" aria-labelledby="travel-heading">
+        <defs>
+          <pattern id="grid" width="45" height="45" patternUnits="userSpaceOnUse" y="30">
+            <path d="M0 45V0H45" fill="none" stroke="#345b75" stroke-opacity=".12" stroke-width=".7"/>
+          </pattern>
+        </defs>
+        <image width="1080" height="435" href="assets/coast.svg"/>
+        <rect width="1080" height="435" fill="url(#grid)"/>
+        <g id="marks"></g>
+      </svg>
+      <a class="credit" href="https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/" target="_blank" rel="noopener">Natural Earth ↗</a>
+    </div>
+    <p class="map-note" data-zh="图中标出我去过的地方。国家标记仅表示到访过该国。">These are places I’ve visited. Country markers represent the country as a whole.</p>
+    <div class="map-index" aria-live="polite"></div>
+  </section>
+  <a class="textlink back" href="index.html"><svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg> <span data-zh="返回学术主页">Back to academic profile</span></a>
+</main>
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 <span data-zh="舒裕涵">Yuhan Shu</span></span>
+    <a href="mailto:syh2020whu@gmail.com">syh2020whu@gmail.com</a>
+    <a href="#top"><span data-zh="回到顶部">Back to top</span> <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a>
+  </div>
+</footer>
+</body>
+</html>

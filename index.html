@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbfaf5">
+  <title>Yuhan (Kelly) Shu 舒裕涵 · Wuhan University</title>
+  <meta name="description" content="Yuhan (Kelly) Shu, M.A. student and research assistant at Wuhan University, is interested in natural language processing, optical character recognition, and computer vision.">
+  <link rel="icon" type="image/svg+xml" href="assets/kelly.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="site.js"></script>
+</head>
+<body id="top">
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top"><img src="assets/kelly.svg" width="42" height="42" alt=""><span lang="en">Kelly</span></a>
+    <nav id="nav" aria-label="Main">
+      <a href="#about" data-zh="关于我" aria-current="location">About</a>
+      <a href="#research" data-zh="研究">Research</a>
+      <a href="#publications" data-zh="论文">Publications</a>
+      <a href="#experience" data-zh="经历">Experience</a>
+      <a href="#honors" data-zh="荣誉">Honors</a>
+      <a href="personal.html" data-zh="生活">Personal</a>
+    </nav>
+    <button class="language" type="button"><svg aria-hidden="true" class="icon globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></svg><span data-zh="EN" lang="zh-Hans">中文</span></button>
+    <button class="hamburger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg aria-hidden="true" class="icon menu" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></svg><svg aria-hidden="true" class="icon close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+  </div>
+</header>
+<main>
+  <section class="hero" id="about">
+    <div class="scenery" role="img" aria-label="武汉大学 · Wuhan University"></div>
+    <div class="wrap">
+      <div class="intro">
+        <div class="identity">
+          <button class="portrait" type="button" aria-controls="portrait" aria-haspopup="dialog" aria-label="View photo · 查看照片">
+            <img src="assets/yuhan.webp" width="1080" height="1440" alt="Yuhan Shu 舒裕涵">
+          </button>
+          <div>
+            <div class="status" data-zh="正在寻找博士机会">Seeking PhD opportunities</div>
+            <h1><span lang="en">Yuhan Shu</span> <span lang="zh-Hans">舒裕涵</span></h1>
+          </div>
+        </div>
+        <dialog class="photo-detail" id="portrait" aria-label="Yuhan Shu 舒裕涵">
+          <form method="dialog"><button aria-label="Close" autofocus><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></svg></button></form>
+          <img src="assets/yuhan.webp" width="1080" height="1440" alt="Yuhan Shu 舒裕涵">
+        </dialog>
+        <p class="role" data-zh="研究兴趣 · NLP、OCR 与计算机视觉">Interested in NLP, OCR, and computer vision</p>
+        <p class="bio" data-zh="我是武汉大学中国古典文献学硕士研究生，也在人工智能学院担任研究助理。">I’m an M.A. student in classical Chinese philology and an AI research assistant at <strong>Wuhan University</strong>.</p>
+        <div class="actions">
+          <a class="button primary" href="Yuhan_Shu_CV.pdf" download="Yuhan_Shu_CV.pdf"><svg aria-hidden="true" class="icon download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg><span data-zh="下载简历">Download CV</span></a>
+          <a class="button" href="mailto:syh2020whu@gmail.com" title="syh2020whu@gmail.com"><svg aria-hidden="true" class="icon email" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.2"/><path d="m3 6 9 7 9-7"/></svg><span data-zh="邮件联系">Email</span></a>
+          <a class="textlink" href="https://aclanthology.org/people/yuhan-shu/unverified/" target="_blank" rel="noopener"><svg aria-hidden="true" class="icon book" viewBox="0 0 24 24"><path d="M12 6c-3-2-6-2.5-10-2v15c4-.5 7 0 10 2 3-2 6-2.5 10-2V4c-4-.5-7 0-10 2Zm0 0v15"/></svg>ACL Anthology <svg aria-hidden="true" class="icon open" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <button class="peek" type="button" aria-haspopup="dialog" aria-controls="quiz">
+      <span data-zh="和小吉猜金文">Guess a glyph</span>
+      <img src="assets/xiaoji.webp" width="350" height="303" alt="">
+    </button>
+  </section>
+  <dialog id="quiz" aria-labelledby="quiz-heading">
+    <form method="dialog"><button aria-label="Close" autofocus><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></svg></button></form>
+    <div class="quiz-series"><span data-zh="吉金智识">Jijin Zhishi</span> <span id="step"></span></div>
+    <h2 id="quiz-heading" data-zh="猜猜这枚金文">Can you read this glyph?</h2>
+    <div class="specimen"><img width="120" height="120" alt=""></div>
+    <div class="answers"></div>
+    <div class="response">
+      <img src="assets/xiaoji.webp" width="350" height="303" alt="">
+      <p role="status"></p>
+    </div>
+    <div class="quiz-foot">
+      <a href="#jijin" data-zh="了解吉金智识 ↘">About the project ↘</a>
+      <button type="button" hidden></button>
+    </div>
+  </dialog>
+  <section class="wrap block" id="research">
+    <div class="section-head">
+      <h2 data-zh="研究选题">Selected Research</h2>
+      <a class="textlink" href="#publications"><span data-zh="查看论文">View publications</span> <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a>
+    </div>
+    <div class="studies">
+      <article>
+        <div class="spot ding" aria-hidden="true"></div>
+        <h3><button type="button" aria-haspopup="dialog" aria-controls="ding"><span data-zh="字形的视觉表征">Visual Representations</span><svg aria-hidden="true" class="icon open" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></button></h3>
+        <p data-zh="已知青铜器的铭文用字后，视觉模型还能从字形中提取多少断代信息？">Can vision models use glyph shapes to date bronze vessels beyond what the text alone tells us?</p>
+        <dialog id="ding" aria-labelledby="ding-title">
+          <form method="dialog"><button aria-label="Close" autofocus><svg aria-hidden="true" class="icon close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></svg></button></form>
+          <div class="spot ding" aria-hidden="true"></div>
+          <h2 id="ding-title" data-zh="金文字形与断代">Dating Bronze Inscriptions</h2>
+          <p data-zh="我使用 18,448 张金文字形图像测试 DINOv2 和 CLIP。在十次数据划分中，同一器主的铜器始终放在同一组。与只看用字的基线相比，加入字形信息后，器物断代准确率提高了 5.4 个百分点。">I tested DINOv2 and CLIP on 18,448 glyph images. I kept vessels from the same owner together in each of ten train–test splits. Adding glyph information to character identity improved vessel dating accuracy by 5.4 percentage points.</p>
+          <p data-zh="同一篇铭文的拓本和摹本，图像面貌可能相差很大。只用拓本并在基线中加入八项简单图像统计特征后，视觉嵌入带来的额外提升降至 0.8 个百分点。">A rubbing and a tracing can look quite different even when they record the same inscription. When I restricted the test to rubbings and added eight simple image statistics to the baseline, the extra gain from the embeddings fell to 0.8 points.</p>
+          <a class="textlink" href="https://arxiv.org/abs/2612.09105" target="_blank" rel="noopener">arXiv · 2612.09105 <svg aria-hidden="true" class="icon open" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+        </dialog>
+      </article>
+      <article>
+        <div class="spot booklet" aria-hidden="true"></div>
+        <h3><button type="button" aria-haspopup="dialog" aria-controls="booklet"><span data-zh="评测数据污染">Data Contamination</span><svg aria-hidden="true" class="icon open" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></button></h3>
+        <p data-zh="模型在训练时见过参考答案，会怎样影响它在古诗理解任务上的得分？">How does seeing reference answers during training affect a model’s scores on poetry comprehension?</p>
+        <dialog id="booklet" aria-labelledby="booklet-title">
+          <form method="dialog"><button aria-label="Close" autofocus><svg aria-hidden="true" class="icon close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></svg></button></form>
+          <div class="spot booklet" aria-hidden="true"></div>
+          <h2 id="booklet-title" data-zh="古诗评测与数据污染">Evaluating Classical Poetry</h2>
+          <p data-zh="我核查了 CCPA 训练集中的 1,304 条关键词释义。文本规范化后，89% 的释义能在同一网站的对应诗词页面上找到匹配。随机打乱页面与诗词的配对后，匹配率仅为 1%。">I checked 1,304 keyword glosses from the CCPA training split. After normalization, 89% matched the corresponding pages of a single website. Only 1% matched when I paired each poem with a random page.</p>
+          <p data-zh="在另一项实验中，我对 Qwen3.5-9B 进行 LoRA 微调，控制训练时引入网页注释的比例。接触过答案的诗词在依赖参考答案的指标上得分更高，但两位专家对 50 个样本的评价没有显示出统计显著的提升。">In a separate experiment, I varied exposure to web annotations during LoRA fine-tuning of Qwen3.5-9B. Reference-based scores rose on the exposed poems, but two experts found no statistically significant improvement in a sample of 50 items.</p>
+          <em data-zh="论文撰写中">Manuscript in preparation</em>
+        </dialog>
+      </article>
+      <article>
+        <div class="spot scholars" aria-hidden="true"></div>
+        <h3><button type="button" aria-haspopup="dialog" aria-controls="scholars"><span data-zh="大语言模型评测">LLM Evaluation</span><svg aria-hidden="true" class="icon open" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></button></h3>
+        <p data-zh="大模型能否分清学界已有定论、证据不足和仅有术语差异的情况？">Can a language model tell an open research question from a disagreement over terminology?</p>
+        <dialog id="scholars" aria-labelledby="scholars-title">
+          <form method="dialog"><button aria-label="Close" autofocus><svg aria-hidden="true" class="icon close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></svg></button></form>
+          <div class="spot scholars" aria-hidden="true"></div>
+          <h2 id="scholars-title" data-zh="大模型与学术分歧">Scholarly Disagreement</h2>
+          <p data-zh="我在武汉大学人工智能学院 Qianqian Xie 教授课题组设计了一套以汉语音韵学和文献学为基础的评测，考察模型能否辨别已有定论的问题、尚缺证据的问题和术语之争。">In Prof. Qianqian Xie’s group, I’m building a benchmark in Chinese historical phonology and philology. It asks models to distinguish questions with settled answers, questions where evidence is still missing, and disputes that turn on terminology.</p>
+          <p data-zh="我也在考察提问语言是否影响模型的立场。对 48 份回答进行试评时，两个模型评审在原评分规则下对 25 份回答判断一致，修订规则后增至 35 份。两轮均关闭推理模式。">I also test whether changing the language of the question shifts a model’s answer. In a pilot with 48 responses, two model judges agreed on 25 cases using my original rubric and 35 after revision. Reasoning mode was off in both runs.</p>
+          <em data-zh="论文撰写中">Manuscript in preparation</em>
+        </dialog>
+      </article>
+    </div>
+  </section>
+  <section class="wrap block" id="publications">
+    <div class="section-head">
+      <h2 data-zh="论文与手稿">Publications</h2>
+      <a class="textlink" href="https://aclanthology.org/people/yuhan-shu/unverified/" target="_blank" rel="noopener">ACL Anthology <svg aria-hidden="true" class="icon open" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </div>
+    <ol class="papers">
+      <li>
+        <span class="meta" data-zh="2026 · 预印本">2026 · Preprint</span>
+        <div>
+          <h3 lang="en"><a href="https://arxiv.org/abs/2612.09105" target="_blank" rel="noopener">Does Glyph Form Date Chinese Bronze Inscriptions? Controlling for Lexicon and Medium.</a></h3>
+          <p><b>Yuhan Shu</b>, Lifeng Han, Ziyi Li, Xiaohu Du, Yinqi Liu</p>
+        </div>
+        <a class="textlink" href="https://arxiv.org/abs/2612.09105" target="_blank" rel="noopener">arXiv <svg aria-hidden="true" class="icon open" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </li>
+      <li>
+        <span class="meta">2026 · LT4HALA</span>
+        <div>
+          <h3 lang="en"><a href="https://aclanthology.org/2026.lt4hala-1.34/" target="_blank" rel="noopener">Multi-Task Learning Trade-offs in Vision–Language Models for Ancient Chinese OCR: An Empirical Analysis of Parameter-Efficient Adaptation.</a></h3>
+          <p>Huizi Zhou*, <b>Yuhan Shu*</b> <span data-zh="（* 共同一作）">(* equal contribution)</span></p>
+          <p>LT4HALA @ LREC 2026, pp. 330–338</p>
+        </div>
+        <a class="textlink" href="https://aclanthology.org/2026.lt4hala-1.34.pdf" target="_blank" rel="noopener">PDF <svg aria-hidden="true" class="icon open" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+      </li>
+      <li>
+        <span class="meta">2026 · CCL26-Eval</span>
+        <div>
+          <h3 lang="en">System Report for CCL26-Eval Task 9: Classical Chinese Poetry Understanding and Reasoning via LoRA Fine-Tuning on Qwen3.5-9B.</h3>
+          <p><b>Yuhan Shu</b>, Lifeng Han</p>
+          <p data-zh="系统报告 · 古典诗词鉴赏赛道团队第三名">System report · Third place in classical Chinese poetry appreciation</p>
+        </div>
+      </li>
+    </ol>
+    <details>
+      <summary><span data-zh="在写论文与文献学手稿（4）">Work in progress &amp; philology manuscripts (4)</span><svg aria-hidden="true" class="icon plus" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></svg></summary>
+      <ol class="papers">
+        <li><span class="meta" data-zh="撰写中">In preparation</span><div>
+          <h3>When the Answer Key Is Online: Reference Retrievability and Metric Validity in Classical Chinese Poetry Evaluation.</h3>
+          <p><b>Yuhan Shu</b> et al.</p>
+        </div></li>
+        <li><span class="meta" data-zh="撰写中">In preparation</span><div>
+          <h3>Settled, Underdetermined, or Merely Verbal? Probing How LLMs Represent Scholarly Disagreement in Chinese Historical Phonology and Philology.</h3>
+          <p><b>Yuhan Shu</b></p>
+        </div></li>
+        <li><span class="meta" data-zh="2026 · 会议报告">2026 · Talk</span><div>
+          <h3 data-zh="《说文》读若段注合韵考辨">Duan Yucai’s <i>Heyun</i> Notes on the <i>Duruo</i> Glosses of the <i>Shuowen Jiezi</i>: A Critical Examination.</h3>
+          <p data-zh="舒裕涵 · 第七届语言学研究生联合论坛">Yuhan Shu · 7th Joint Graduate Forum on Linguistics</p>
+        </div></li>
+        <li><span class="meta" data-zh="2025 · 会议报告">2025 · Talk</span><div>
+          <h3 data-zh="台声系古今音变考">Sound Changes in the <i>Tai</i> 台 Phonetic Series from Old to Modern Chinese.</h3>
+          <p data-zh="舒裕涵 · 西湖大学艺术考古与历史语言学暑期研讨班">Yuhan Shu · Westlake University Summer Seminar on Art Archaeology and Historical Linguistics</p>
+        </div></li>
+      </ol>
+    </details>
+  </section>
+  <section class="wrap block" id="experience">
+    <div class="section-head">
+      <h2 data-zh="学术经历">Experience</h2>
+      <a class="textlink" href="assets/Yuhan-Shu-CV.pdf" target="_blank" rel="noopener"><span data-zh="一页简历">One-page CV</span> <svg aria-hidden="true" class="icon open" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </div>
+    <article class="jijin" id="jijin">
+      <div>
+        <p class="meta" data-zh="2026 年 11 月 · “文化中国”全国一等奖">November 2026 · National First Prize, Cultural China</p>
+        <h3><span data-zh="吉金智识">Jijin Zhishi</span> <span class="other-name" data-zh="Jijin Zhishi">吉金智识</span></h3>
+        <p data-zh="我们为博物馆观众开发了一个金文识读平台。上传拓片后，模型会逐字标出位置并给出对应的现代汉字。访客还能在收录 1,690 个字头的字典里对照字形、听上古拟音，跟着笔画描红。">Our team built a platform to help museum visitors read bronze inscriptions. It locates characters on a rubbing and suggests modern equivalents. The dictionary covers 1,690 characters, with historical forms to compare, reconstructed Old Chinese pronunciations to hear and strokes to trace.</p>
+      </div>
+      <div class="specimens">
+        <p data-zh="试着认一认，点字形看释文。">Can you read these? Select a glyph to reveal its meaning.</p>
+        <div class="glyphs">
+          <button type="button" aria-pressed="false" aria-label="Glyph 1" data-number="1">
+            <img src="assets/glyph-sun.svg" width="90" height="90" alt="">
+            <span hidden><b>日</b> Sun</span>
+          </button>
+          <button type="button" aria-pressed="false" aria-label="Glyph 2" data-number="2">
+            <img src="assets/glyph-moon.svg" width="90" height="90" alt="">
+            <span hidden><b>月</b> Moon</span>
+          </button>
+          <button type="button" aria-pressed="false" aria-label="Glyph 3" data-number="3">
+            <img src="assets/glyph-mountain.svg" width="90" height="90" alt="">
+            <span hidden><b>山</b> Mountain</span>
+          </button>
+          <button type="button" aria-pressed="false" aria-label="Glyph 4" data-number="4">
+            <img src="assets/glyph-person.svg" width="90" height="90" alt="">
+            <span hidden><b>人</b> Person</span>
+          </button>
+        </div>
+        <small data-zh="字形选自「吉金智识」金文字库">From the Jijin Zhishi glyph collection</small>
+      </div>
+    </article>
+    <div class="timeline">
+      <div>
+        <h3 data-zh="科研与项目">Research & projects</h3>
+        <article>
+          <span class="meta" data-zh="2026 至今">2026 – present</span>
+          <h4 data-zh="武汉大学 · 研究助理">Research Assistant · Wuhan University</h4>
+          <p data-zh="人工智能学院 Qianqian Xie 教授课题组，研究大语言模型如何处理学术分歧。">School of Artificial Intelligence, Prof. Qianqian Xie’s group. I design tests of how language models handle scholarly disagreement.</p>
+        </article>
+        <article>
+          <span class="meta" data-zh="2026">2026</span>
+          <h4 data-zh="世界 AI4S 大赛 · 古文字识别">Ancient Chinese Script Recognition · AI4S</h4>
+          <p data-zh="负责金文数据校订，整合九种古文字资料，建立收录约 12.7 万张字形图像的数据库。团队获线上榜单第三名、总决赛二等奖。">I curated bronze inscription data and integrated nine collections into a searchable database of 127,000 glyph images. Our team placed third on the online leaderboard and won Second Prize in the finals.</p>
+        </article>
+        <article>
+          <span class="meta" data-zh="硕士阶段">M.A. research</span>
+          <h4 data-zh="《中州音韵辑要》校勘">Critical edition of Zhongzhou Yinyun Jiyao</h4>
+          <p data-zh="国家古籍整理出版资助项目。独立承担约十万字的校勘工作，梳理版本源流，逐字比勘并撰写校记。">As sole collator, I compared editions and compiled a critical apparatus for this 100,000-character work under the national ancient books program.</p>
+        </article>
+        <article>
+          <span class="meta" data-zh="2025">2025</span>
+          <h4 data-zh="数字《黄鹤楼集》">Digital Huanghelou Ji</h4>
+          <p data-zh="作为核心成员参与《黄鹤楼集》数字化，项目获“文化中国”两创大赛一等奖，入选全国古籍数字化与活化利用优秀案例。">I helped digitize the Yellow Crane Tower anthology. Our team won First Prize in the Cultural China competition, and the project received national recognition for ancient book digitization.</p>
+        </article>
+        <article>
+          <span class="meta">2025</span>
+          <h4 data-zh="王祯《农书》互动游戏">Wang Zhen’s Nong Shu</h4>
+          <p data-zh="我带领团队将元代农学著作《农书》改编为互动游戏，在第四届东亚古籍数字人文论坛获优秀典籍活化奖。">I led a team that adapted Wang Zhen’s agricultural treatise into an interactive game. The project received the Outstanding Classic Revitalization Award at the 4th East Asian Forum on Digital Humanities for Ancient Books.</p>
+        </article>
+      </div>
+      <div>
+        <h3 data-zh="教育经历">Education</h3>
+        <article>
+          <span class="meta" data-zh="2024.09 至今">Sep 2024 – present</span>
+          <h4 data-zh="武汉大学">Wuhan University</h4>
+          <p data-zh="古籍整理研究所，中国古典文献学硕士研究生，预计 2027 年 6 月毕业。">M.A. in Classical Chinese Philology, Institute of Ancient Books Collation and Research. Expected June 2027.</p>
+        </article>
+        <article>
+          <span class="meta" data-zh="2025.08 – 2026.01">Aug 2025 – Jan 2026</span>
+          <h4 data-zh="中央大学">National Central University</h4>
+          <p data-zh="交换学习，台湾桃园。">Exchange semester in Taoyuan, Taiwan.</p>
+        </article>
+        <article>
+          <span class="meta" data-zh="2020.09 – 2024.06">Sep 2020 – Jun 2024</span>
+          <h4 data-zh="武汉大学">Wuhan University</h4>
+          <p data-zh="汉语言文学专业，强基计划古文字学方向，文学学士。">B.A. in Chinese Language and Literature, Paleography Track.</p>
+        </article>
+        <article>
+          <span class="meta" data-zh="2023.07 – 2023.09">Jul – Sep 2023</span>
+          <h4 data-zh="英属哥伦比亚大学">University of British Columbia</h4>
+          <p data-zh="暑期项目，加拿大温哥华。">Summer program in Vancouver, Canada.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section id="honors" class="wrap block">
+    <div class="section-head">
+      <h2 data-zh="所获荣誉">Selected Honors</h2>
+      <a class="textlink" href="Yuhan_Shu_CV.pdf" target="_blank" rel="noopener"><span data-zh="完整简历">Full CV</span> <svg aria-hidden="true" class="icon open" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+    </div>
+    <ol class="award-list">
+        <li><time>2026</time><strong data-zh="一等奖">First Prize</strong><div><span data-zh="第三届中国研究生“文化中国”两创大赛">3rd Cultural China “Two Creations” Competition</span><p data-zh="吉金智识 · 全国总决赛，团队奖">Jijin Zhishi · National finals, team award</p></div></li>
+        <li><time>2026</time><strong data-zh="二等奖">Second Prize</strong><div><span data-zh="第四届世界科学智能大赛">4th World AI4S Prize</span><p data-zh="古文字识别赛道 · 总决赛，Darkscope 团队">Ancient Script Recognition · Finals, team Darkscope</p></div></li>
+        <li><time>2026</time><strong data-zh="三等奖">Third Prize</strong><div><span data-zh="CCL26-Eval 任务九">CCL26-Eval Task 9</span><p data-zh="古诗词赏析测评 · 团队奖">Classical Chinese Poetry Appreciation · Team award</p></div></li>
+        <li><time>2025</time><strong data-zh="一等奖">First Prize</strong><div><span data-zh="中国研究生“文化中国”两创大赛">Cultural China “Two Creations” Competition</span><p data-zh="数字《黄鹤楼集》· 团队奖">Digital Huanghelou Ji · Team award</p></div></li>
+        <li><time>2025</time><strong data-zh="优秀典籍活化奖">Outstanding Classic Revitalization Award</strong><div><span data-zh="第四届东亚古籍数字人文论坛">4th East Asian Forum on Digital Humanities for Ancient Books</span><p data-zh="王祯《农书》互动游戏 · 项目负责人">Interactive adaptation of Wang Zhen’s Nong Shu · Team lead</p></div></li>
+        <li><time>2025</time><strong data-zh="一等奖">First Prize</strong><div><span data-zh="武汉大学研创风采大赛">Wuhan University Research and Innovation Showcase</span><p data-zh="数字《黄鹤楼集》· 团队奖">Digital Huanghelou Ji · Team award</p></div></li>
+        <li><time>2025</time><strong data-zh="优秀学业奖学金一等奖">First-Class Academic Scholarship</strong><div><span data-zh="武汉大学">Wuhan University</span></div></li>
+        <li><time>2025</time><strong data-zh="优秀研究生">Outstanding Graduate Student</strong><div><span data-zh="武汉大学">Wuhan University</span></div></li>
+    </ol>
+  </section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <span>© 2026 <span data-zh="舒裕涵">Yuhan Shu</span></span>
+    <a href="mailto:syh2020whu@gmail.com">syh2020whu@gmail.com</a>
+    <a href="https://www.sohu.com/a/1022432467_161795" rel="noopener" target="_blank" data-zh="校园转绘原图 ↗">Campus photo reference ↗</a>
+    <a href="#top"><span data-zh="回到顶部">Back to top</span> <svg aria-hidden="true" class="icon arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></a>
+  </div>
+</footer>
+</body>
+</html>

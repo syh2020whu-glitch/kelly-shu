@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+ <defs><filter id="rough" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency=".48" numOctaves="3" result="noise"/><feDisplacementMap in="SourceGraphic" in2="noise" scale="2.2" xChannelSelector="R" yChannelSelector="G"/></filter></defs>
+ <g filter="url(#rough)">
+ <rect x="1" y="1" width="46" height="46" rx="4" fill="#b34430"/>
+ <g stroke="#fffbeb" fill="none" stroke-linejoin="round" stroke-linecap="round">
+ <rect x="4" y="4" width="40" height="40" rx="2" stroke-width="1.4"/>
+ <path d="M8 16Q14 13 16 8Q19 13 24 15M10 18H22M16 15V26M8 23H24M10 29H22V39H10ZM27 9H39Q38 12 33 18M28 15L35 21M26 22H40L38 29M33 22V38Q31 40 27 39" stroke-width="2.55"/>
+ </g></g></svg>
